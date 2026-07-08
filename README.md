@@ -122,9 +122,9 @@ road-accident-analysis/
 
 ---
 
-## 📈 Dashboard Features
+## 🔍 Dashboard Features
 
-### 📊 KPI Cards
+### 1. KPI Cards
 
 Displays key performance indicators including:
 
@@ -134,11 +134,7 @@ Displays key performance indicators including:
 - Current Year Serious Casualties
 - Current Year Slight Casualties
 
-![KPI Cards](Images/KPI_Cards.png)
-
----
-
-### 🚗 Vehicle-wise Casualties
+### 2. Vehicle-wise Casualties
 
 Analyzes casualty distribution across different vehicle categories.
 
@@ -149,27 +145,16 @@ Analyzes casualty distribution across different vehicle categories.
 - Buses
 - Others
 
-![Vehicle Wise Casualties](Images/Vehicle_Wise_Casualties.png)
-
----
-
-### 📅 Monthly Casualty Trend
+### 3. Monthly Casualty Trend
 
 Compares current year and previous year casualties across all months.
 
-![Monthly Trend](Images/Monthly_Trend.png)
 
----
-
-### 🌆 Casualties by Area Type
+### 4. Casualties by Area Type
 
 Visualizes the percentage distribution of casualties between Urban and Rural areas.
 
-![Area Type](Images/Area_Type.png)
-
----
-
-### 🛣 Casualties by Road Type
+### 5. Casualties by Road Type
 
 Shows casualty distribution across different road categories.
 
@@ -179,46 +164,28 @@ Shows casualty distribution across different road categories.
 - One Way Street
 - Slip Road
 
-![Road Type](Images/Road_Type.png)
-
----
-
-### 🌞 Casualties by Light Conditions
+### 6. Casualties by Light Conditions
 
 Compares accidents occurring during Daylight and Darkness.
 
-![Light Conditions](Images/Light_Conditions.png)
-
----
-
-### 🗺 Casualties by Location
+### 7. Casualties by Location
 
 Interactive geographical visualization of accident locations.
 
-![Location Map](Images/Casualties_Location_Map.png)
-
----
-
-### Road Surface Filter
+### 8. Road Surface Filter
 
 - Dry
 - Wet
 - Snow / Ice
 - Flood
 
-![Road Surface](Images/Road_Surface.png)
-
----
-
-### Weather Filter
+### 9. Weather Filter
 
 - Fine
 - Rain
 - Fog
 - Snow
 - Other
-
-![Weather Conditions](Images/Weather_Conditions.png)
 
 ---
 
@@ -245,7 +212,7 @@ The complete SQL documentation is available in:
 
 ---
 
-## 📊 Business Insights
+## 📈 Business Insights
 
 - Total casualties decreased by **11.9%** compared to the previous year.
 - Cars accounted for the highest number of casualties among all vehicle categories.
