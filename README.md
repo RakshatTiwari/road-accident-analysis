@@ -4,12 +4,13 @@
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=28&pause=1000&color=36BCF7&center=true&vCenter=true&width=700&lines=Road+Accident+Analysis;SQL+Server+%7C+Power+BI;Business+Intelligence+Project)](https://git.io/typing-svg)
 
-![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
-![SSMS](https://img.shields.io/badge/SSMS-0078D4?style=for-the-badge&logo=microsoft&logoColor=white)
-![Excel](https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![SQL Server](https://img.shields.io/badge/SQL%20Server-Database-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white)
+![SSMS](https://img.shields.io/badge/SSMS-SQL%20Development-0078D4?style=flat-square&logo=microsoft&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-Queries-336791?style=flat-square)
+![Power BI](https://img.shields.io/badge/Power%20BI-Dashboard-F2C811?style=flat-square&logo=powerbi&logoColor=black)
+![Microsoft Excel](https://img.shields.io/badge/Microsoft%20Excel-Dataset-217346?style=flat-square&logo=microsoftexcel&logoColor=white)
+![Git](https://img.shields.io/badge/Git-Version%20Control-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-Repository-181717?style=flat-square&logo=github&logoColor=white)
 
 </div>
 
@@ -33,7 +34,7 @@ The project demonstrates a complete analytics workflow including database creati
 
 ---
 
-# 🎯 Project Objectives
+## 🎯 Project Objectives
 
 - Analyze current year road accident casualties
 - Compare current year and previous year accident trends
@@ -48,7 +49,7 @@ The project demonstrates a complete analytics workflow including database creati
 
 ---
 
-# 🛠 Tech Stack
+## 🛠 Tech Stack
 
 | Tool | Purpose |
 |------|----------|
@@ -59,30 +60,30 @@ The project demonstrates a complete analytics workflow including database creati
 
 ---
 
-# 🔄 Project Workflow
+## 🔄 Project Workflow
 
 ```text
-Dataset (CSV / Excel)
-        │
-        ▼
-SQL Server Database
-        │
-        ▼
-Data Cleaning & SQL Analysis
-        │
-        ▼
-Business Intelligence Queries
-        │
-        ▼
-Power BI Dashboard
-        │
-        ▼
-Business Insights
+                              Dataset (CSV / Excel)
+                                        │
+                                        ▼
+                              SQL Server Database
+                                        │
+                                        ▼
+                          Data Cleaning & SQL Analysis
+                                        │
+                                        ▼
+                          Business Intelligence Queries
+                                        │
+                                        ▼
+                                Power BI Dashboard
+                                        │
+                                        ▼
+                                Business Insights
 ```
 
 ---
 
-# 📂 Repository Structure
+## 📂 Project Structure
 
 ```text
 road-accident-analysis/
@@ -121,9 +122,9 @@ road-accident-analysis/
 
 ---
 
-# 📈 Dashboard Features
+## 📈 Dashboard Features
 
-## 📊 KPI Cards
+### 📊 KPI Cards
 
 Displays key performance indicators including:
 
@@ -137,7 +138,7 @@ Displays key performance indicators including:
 
 ---
 
-## 🚗 Vehicle-wise Casualties
+### 🚗 Vehicle-wise Casualties
 
 Analyzes casualty distribution across different vehicle categories.
 
@@ -152,7 +153,7 @@ Analyzes casualty distribution across different vehicle categories.
 
 ---
 
-## 📅 Monthly Casualty Trend
+### 📅 Monthly Casualty Trend
 
 Compares current year and previous year casualties across all months.
 
@@ -160,7 +161,7 @@ Compares current year and previous year casualties across all months.
 
 ---
 
-## 🌆 Casualties by Area Type
+### 🌆 Casualties by Area Type
 
 Visualizes the percentage distribution of casualties between Urban and Rural areas.
 
@@ -168,7 +169,7 @@ Visualizes the percentage distribution of casualties between Urban and Rural are
 
 ---
 
-## 🛣 Casualties by Road Type
+### 🛣 Casualties by Road Type
 
 Shows casualty distribution across different road categories.
 
@@ -182,7 +183,7 @@ Shows casualty distribution across different road categories.
 
 ---
 
-## 🌞 Casualties by Light Conditions
+### 🌞 Casualties by Light Conditions
 
 Compares accidents occurring during Daylight and Darkness.
 
@@ -190,15 +191,13 @@ Compares accidents occurring during Daylight and Darkness.
 
 ---
 
-## 🗺 Casualties by Location
+### 🗺 Casualties by Location
 
 Interactive geographical visualization of accident locations.
 
 ![Location Map](Images/Casualties_Location_Map.png)
 
 ---
-
-## 🎛 Interactive Filters
 
 ### Road Surface Filter
 
@@ -223,7 +222,7 @@ Interactive geographical visualization of accident locations.
 
 ---
 
-# 🗄 SQL Analysis
+## 🗄 SQL Analysis
 
 The SQL implementation includes:
 
@@ -246,7 +245,7 @@ The complete SQL documentation is available in:
 
 ---
 
-# 📊 Business Insights
+## 📊 Business Insights
 
 - Total casualties decreased by **11.9%** compared to the previous year.
 - Cars accounted for the highest number of casualties among all vehicle categories.
@@ -258,17 +257,15 @@ The complete SQL documentation is available in:
 
 ---
 
-# 🚀 Getting Started
+## 🚀 Installation
 
-## 1. Clone the Repository
+### 1. Clone the Repository:
 
 ```bash
 git clone https://github.com/RakshatTiwari/road-accident-analysis.git
 ```
 
----
-
-## 2. Create the Database
+### 2. Create the Database:
 
 Execute:
 
@@ -278,9 +275,7 @@ SQL/Road_Accident_Database.sql
 
 using SQL Server Management Studio.
 
----
-
-## 3. Import Dataset
+### 3. Import Dataset:
 
 Import
 
@@ -294,9 +289,7 @@ using
 Tasks → Import Flat File
 ```
 
----
-
-## 4. Execute SQL Queries
+### 4. Execute SQL Queries:
 
 Run
 
@@ -306,9 +299,7 @@ SQL/Road_Accident_Queries.sql
 
 to generate all analytical outputs.
 
----
-
-## 5. Open Power BI Dashboard
+### 5. Open Power BI Dashboard:
 
 Open
 
@@ -320,18 +311,17 @@ using Microsoft Power BI Desktop.
 
 ---
 
-# 📄 Documentation
+## 📄 Documentation
 
 | Document | Description |
 |-----------|-------------|
 | SQL_Analysis_Report.pdf | Complete SQL Queries and Outputs |
 | Road_Accident_Database.sql | Database Creation Script |
 | Road_Accident_Queries.sql | SQL Analysis Queries |
-| Road_Accident_Analysis.pbix | Interactive Power BI Dashboard |
 
 ---
 
-# 💡 Future Enhancements
+## 💡 Future Enhancements
 
 - Real-time SQL Server integration
 - Predictive accident analysis using Machine Learning
@@ -341,7 +331,7 @@ using Microsoft Power BI Desktop.
 
 ---
 
-# 👨‍💻 Author
+## 👨‍💻 Author
 
 **Rakshat Tiwari**
 
