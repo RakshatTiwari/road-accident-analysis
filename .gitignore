@@ -1,0 +1,16 @@
+# macOS System Files
+.DS_Store
+
+# Windows System Files
+Thumbs.db
+
+# Power BI Temporary Files
+*.pbix.autosave
+*.pbix.lock
+
+# Visual Studio Code
+.vscode/
+
+# Temporary Files
+*.tmp
+*.log
